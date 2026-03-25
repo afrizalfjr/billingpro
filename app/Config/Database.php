@@ -26,10 +26,10 @@ class Database extends Config
      */
     public array $default = [
         'DSN'          => '',
-        'hostname'     => 'localhost',
-        'username'     => '',
-        'password'     => '',
-        'database'     => '',
+        'hostname'     => 'billing_mariadb10',
+        'username'     => 'billing_mariadb10',
+        'password'     => 'billing_mariadb10',
+        'database'     => 'billing_mariadb10',
         'DBDriver'     => 'MySQLi',
         'DBPrefix'     => '',
         'pConnect'     => false,
