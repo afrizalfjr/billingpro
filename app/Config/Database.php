@@ -30,7 +30,7 @@ class Database extends Config
         'username'     => 'billing_mariadb10',
         'password'     => 'billing_mariadb10',
         'database'     => 'billing_mariadb10',
-        'DBDriver'     => 'mariadb',
+        'DBDriver'     => 'MySQLi',
         'DBPrefix'     => '',
         'pConnect'     => false,
         'DBDebug'      => true,
