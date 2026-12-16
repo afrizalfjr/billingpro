@@ -26,7 +26,7 @@ class Database extends Config
      */
     public array $default = [
         'DSN'          => '',
-        'hostname'     => '1_billing_mariadb10',
+        'hostname'     => 'kollapos_1_billing_mariadb10',
         'username'     => 'billing_mariadb10',
         'password'     => 'billing_mariadb10',
         'database'     => 'billing_mariadb10',
