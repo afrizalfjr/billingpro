@@ -1,0 +1,6 @@
+vendor/
+writable/
+public/assets/
+.claude/
+*.sql
+*.md
