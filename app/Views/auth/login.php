@@ -7,6 +7,7 @@
     $logoSrc   = $loginLogo ? base_url('uploads/' . $loginLogo) : base_url('assets/img/stisla-fill.svg');
   ?>
   <img src="<?= $logoSrc ?>" alt="logo" width="100" class="shadow-light rounded-circle">
+  <p class="text-small mt-3 mb-0">Billing dan lisensi <a href="<?= base_url('/') ?>">ApotekPOS</a></p>
 </div>
 
 <div class="card card-primary">

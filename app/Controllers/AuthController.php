@@ -2,6 +2,8 @@
 
 namespace App\Controllers;
 
+use App\Models\PlanModel;
+
 /**
  * AuthController - Handles authentication views redirect
  *
@@ -11,7 +13,7 @@ namespace App\Controllers;
 class AuthController extends BaseController
 {
     /**
-     * Redirect root URL ke login atau dashboard
+     * Root URL: halaman depan billing ApotekPOS, atau dashboard bila sudah login
      */
     public function login()
     {
@@ -19,6 +21,9 @@ class AuthController extends BaseController
             return redirect()->to('/dashboard');
         }
 
-        return redirect()->to(url_to('login'));
+        return view('home', [
+            'title' => 'Billing ApotekPOS',
+            'plans' => (new PlanModel())->getActivePlans(),
+        ]);
     }
 }
