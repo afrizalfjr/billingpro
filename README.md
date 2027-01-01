@@ -2,6 +2,8 @@
 
 **billingpro** adalah aplikasi web berbasis **SaaS (Software as a Service)** untuk manajemen lisensi, billing, dan canvassing. Aplikasi ini memungkinkan pengelolaan paket layanan, pembuatan pesanan, konfirmasi pembayaran manual, penerbitan lisensi, serta manajemen pelanggan oleh tim canvassing (manager).
 
+Repo: `kollaboradev/billingpro`, branch utama: `main`. Perubahan masuk lewat pull request.
+
 ## Fitur Utama
 
 - **Dashboard** — Ringkasan statistik dan overview sistem
